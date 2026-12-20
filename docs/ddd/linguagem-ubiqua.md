@@ -1,6 +1,6 @@
 # Contextos delimitados e linguagem ubíqua
 
-Oficina mecânica | Documentação de domínio | Versão inicial — 12/12/2026
+Oficina mecânica | Documentação de domínio | Versão inicial: 12/12/2026
 
 ## Objetivo
 
@@ -8,13 +8,13 @@ Registrar o vocabulário compartilhado entre especialistas do negócio e desenvo
 
 ## Mapa da modelagem atual
 
-Ordem de serviço (core) — Diagnóstico; Orçamento; Execução da OS.
+Ordem de serviço (core): Diagnóstico; Orçamento; Execução da OS.
 
-Estoque — Item de Estoque.
+Estoque: Item de Estoque.
 
-Catálogos — Serviço; Peça e Insumo.
+Catálogos: Serviço; Peça e Insumo.
 
-Atendimentos — Cliente e Veículo.
+Atendimentos: Cliente e Veículo.
 
 ## Como interpretar
 
@@ -26,7 +26,7 @@ Contexto central da oficina: acompanha a avaliação do veículo, a proposta ao 
 
 ### Agregados identificados
 
-Diagnóstico — registra a avaliação técnica. Orçamento — representa a proposta comercial e seu ciclo de aprovação. Execução da OS — controla a realização dos serviços autorizados.
+Diagnóstico: registra a avaliação técnica. Orçamento: representa a proposta comercial e seu ciclo de aprovação. Execução da OS: controla a realização dos serviços autorizados.
 
 ### Linguagem ubíqua
 
@@ -53,7 +53,7 @@ Controla a disponibilidade física e as quantidades comprometidas para os reparo
 
 ### Agregados identificados
 
-Item de Estoque — controla as quantidades de uma peça ou insumo. Nome alternativo em discussão: Estoque de Peça.
+Item de Estoque: controla as quantidades de uma peça ou insumo. Nome alternativo em discussão: Estoque de Peça.
 
 ### Linguagem ubíqua
 
@@ -80,7 +80,7 @@ Mantém os cadastros de referência utilizados no diagnóstico, orçamento e exe
 
 ### Agregados identificados
 
-Serviço — representa um tipo de serviço cadastrado. Peça e Insumo — representa os itens de referência utilizados nos reparos.
+Serviço: representa um tipo de serviço cadastrado. Peça e Insumo: representa os itens de referência utilizados nos reparos.
 
 ### Linguagem ubíqua
 
@@ -105,7 +105,7 @@ Mantém as informações de clientes e veículos necessárias para iniciar e ide
 
 ### Agregados identificados
 
-Cliente e Veículo — nome do agregado apresentado no diagrama; sua fronteira ainda precisa ser validada.
+Cliente e Veículo: nome do agregado apresentado no diagrama; sua fronteira ainda precisa ser validada.
 
 ### Linguagem ubíqua
 
